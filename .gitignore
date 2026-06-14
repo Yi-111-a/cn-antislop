@@ -1,0 +1,40 @@
+# ── Secrets ──
+config.json
+config.local.json
+*.local.json
+
+# ── Corpora ──
+# Human baseline (potentially copyrighted real-author novels) — NOT tracked.
+# Users must build their own per README §Quick start.
+corpus/human_general/
+corpus/human_genre/
+小说合集/
+novels/
+# Note: corpus/ai/ (DeepSeek-generated) IS tracked as reference data.
+
+# ── Logs ──
+*.log
+analyze_log*.txt
+generate_log*.txt
+skel_log*.txt
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Editor / IDE ──
+.claude/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Test scratch ──
+test_corpus/
+test_output/

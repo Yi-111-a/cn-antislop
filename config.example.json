@@ -1,0 +1,11 @@
+{
+  "llmApiKey": "sk-YOUR_API_KEY_HERE",
+  "llmApiKeys": [
+    "sk-YOUR_API_KEY_1",
+    "sk-YOUR_API_KEY_2",
+    "sk-YOUR_API_KEY_3"
+  ],
+  "baseUrl": "https://api.deepseek.com",
+  "modelName": "deepseek-chat",
+  "memoryKey": ""
+}
